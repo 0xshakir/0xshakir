@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Shakir Ahmed - VAPT and Ethical Hacking">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#06281c"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00ff9c" stroke-opacity=".07"/></pattern>
+</defs>
+<style>
+.name{font:bold 58px 'Courier New',Consolas,monospace;letter-spacing:4px}
+.sub{font:20px 'Courier New',Consolas,monospace;letter-spacing:3px;fill:#8b949e}
+@keyframes scan{0%{transform:translateY(-10px)}100%{transform:translateY(230px)}}
+#scan{animation:scan 4s linear infinite}
+@keyframes glitchA{0%,92%,100%{transform:translate(0,0);opacity:0}94%{transform:translate(-4px,1px);opacity:.8}96%{transform:translate(3px,-1px);opacity:.8}98%{transform:translate(-2px,0);opacity:.8}}
+@keyframes glitchB{0%,92%,100%{transform:translate(0,0);opacity:0}94%{transform:translate(4px,-1px);opacity:.8}96%{transform:translate(-3px,1px);opacity:.8}98%{transform:translate(2px,0);opacity:.8}}
+#ga{animation:glitchA 5s infinite}#gb{animation:glitchB 5s infinite}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+#cur{animation:blink 1s infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+#bar{animation:pulse 3s ease-in-out infinite}
+</style>
+<rect width="1000" height="220" rx="14" fill="url(#bg)"/>
+<rect width="1000" height="220" rx="14" fill="url(#grid)"/>
+<rect id="scan" x="0" y="0" width="1000" height="6" fill="#00ff9c" opacity=".12"/>
+<text class="name" x="500" y="108" text-anchor="middle" fill="#ff3b6b" id="ga">SHAKIR AHMED</text>
+<text class="name" x="500" y="108" text-anchor="middle" fill="#00cfff" id="gb">SHAKIR AHMED</text>
+<text class="name" x="500" y="108" text-anchor="middle" fill="#ffffff">SHAKIR AHMED</text>
+<text class="sub" x="500" y="150" text-anchor="middle">VAPT  |  ETHICAL HACKING  |  CTF</text>
+<rect id="cur" x="745" y="133" width="11" height="20" fill="#00ff9c"/>
+<rect id="bar" x="250" y="178" width="500" height="3" fill="url(#line)"/>
+<text x="24" y="34" fill="#00ff9c" opacity=".7" style="font:13px 'Courier New',monospace">root@kali:~# whoami</text>
+</svg>

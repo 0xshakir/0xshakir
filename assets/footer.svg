@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Thank you for visiting">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1117"/><stop offset=".5" stop-color="#06281c"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.t{font:bold 28px 'Courier New',Consolas,monospace;fill:#ffffff;letter-spacing:2px}
+.s{font:16px 'Courier New',Consolas,monospace;fill:#00ff9c;letter-spacing:1px}
+@keyframes m1{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+@keyframes m2{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
+@keyframes m3{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
+#a{animation:m1 9s infinite}#b{animation:m2 9s infinite}#c{animation:m3 9s infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}100%{transform:translateX(1000px)}}
+#sw{animation:sweep 4s linear infinite}
+</style>
+<rect width="1000" height="120" rx="14" fill="url(#bg)"/>
+<rect x="0" y="0" width="1000" height="3" fill="url(#line)"/>
+<rect id="sw" x="0" y="0" width="300" height="3" fill="#ffffff" opacity=".6"/>
+<text class="t" x="500" y="52" text-anchor="middle">Thanks for visiting!</text>
+<text id="a" class="s" x="500" y="88" text-anchor="middle">Thank you for stopping by my profile.</text>
+<text id="b" class="s" x="500" y="88" text-anchor="middle">Learn to break it, so you can learn to secure it.</text>
+<text id="c" class="s" x="500" y="88" text-anchor="middle">Stay curious. Stay ethical.</text>
+</svg>
